@@ -1,10 +1,10 @@
-Welcome to the FoodOrder-System-Requirements wiki!
+# Welcome to the FoodOrder-System-Requirements wiki!
 
-Functional Requirements (FR)
+# **Functional Requirements (FR)**
 
 FR01: The system shall allow users to create an account and log in
 
-Description: Users must register before placing orders to track their history and save delivery preferences.
+_Description: Users must register before placing orders to track their history and save delivery preferences._
 
 FR02: The system shall display a list of restaurants
 
@@ -18,11 +18,11 @@ FR06: The system shall allow users to track order status
 
 FR07: The system shall allow admin to manage restaurant listings
 
-Non-Functional Requirements (NFR)
+# **Non-Functional Requirements (NFR)**
 
 NFR01: The system shall load pages within 3 seconds
 
-Description: Rapid response times are essential to ensure a smooth user experience and prevent users from abandoning the site.
+_Description: Rapid response times are essential to ensure a smooth user experience and prevent users from abandoning the site._
 
 NFR02: The system shall be available 24/7
 
@@ -32,4 +32,4 @@ NFR04: The system shall ensure secure payment processing
 
 NFR05: The system interface shall be mobile-friendly
 
-Description: The interface must be responsive and optimized for touchscreens, as most users will likely order food via mobile devices.
+_Description: The interface must be responsive and optimized for touchscreens, as most users will likely order food via mobile devices._
